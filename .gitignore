@@ -1,0 +1,20 @@
+# Local cache — contains real Figma file data (keys, emails, etc.)
+cache/
+
+# Python artifacts
+__pycache__/
+*.pyc
+*.pyo
+
+# Env / secrets
+.env
+.env.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
